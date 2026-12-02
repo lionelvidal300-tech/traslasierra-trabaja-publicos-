@@ -1,19 +1,28 @@
 # Traslasierra Trabaja
 
-Bolsa de trabajo para las localidades del valle de Traslasierra, Córdoba. Podés consultar el catálogo sin iniciar sesión. Las ofertas se publican después de revisión.
+Bolsa de trabajo para puestos que se realizan en el Valle de Traslasierra, Córdoba. En la web encontrás empleos, localidades, formación, oficinas y novedades.
 
-[Entrar a la web](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site) · [Elegir una app](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site/android) · [Ver Releases](https://github.com/lionelvidal300-tech/traslasierra-trabaja-publicos-/releases)
+[Web](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site) · [Descargas web](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site/android) · [Releases](https://github.com/lionelvidal300-tech/traslasierra-trabaja-publicos-/releases) · [Changelog](CHANGELOG.md)
 
-## Android 1.0.0
+## Beta 1.1.0-beta.1
 
-| Variante | Para quién | Descarga |
+Requiere Android 8.0 o posterior. Los instaladores beta tienen código 8 y se distribuyen de forma manual.
+
+| Variante | Para quién | APK |
 | --- | --- | --- |
-| Usuarios | Buscar, guardar y postularte a ofertas | [APK Usuarios](descargas/v1.0.0/traslasierratrabaja-usuarios.apk?raw=1) |
-| Empresas | Gestionar organizaciones, avisos y postulaciones | [APK Empresas](descargas/v1.0.0/traslasierratrabaja-empresas.apk?raw=1) |
-| Emprendedores | Presentar proyectos y administrar búsquedas vinculadas | [APK Emprendedores](descargas/v1.0.0/traslasierratrabaja-emprendedores.apk?raw=1) |
+| Usuarios | Buscar, guardar y postularte, usar InfoGuía y acceder a Mi CV | [Usuarios](descargas/v1.1.0-beta.1/traslasierratrabaja-usuarios.apk?raw=1) |
+| Empresas | Verificar una organización, publicar, gestionar candidatos y preparar novedades | [Empresas](descargas/v1.1.0-beta.1/traslasierratrabaja-empresas.apk?raw=1) |
+| Emprendedores | Presentar proyectos, vincular avisos y cambiar al perfil laboral personal | [Emprendedores](descargas/v1.1.0-beta.1/traslasierratrabaja-emprendedores.apk?raw=1) |
+| Municipios | Acreditar una oficina, gestionar convocatorias, delegar permisos y publicar novedades | [Municipios](descargas/v1.1.0-beta.1/traslasierratrabaja-municipios.apk?raw=1) |
 
-Requiere Android 8.0 o posterior. Abrí el archivo descargado con el instalador de Android. La variante Usuarios conserva el paquete y la firma elegidos para la versión anterior. Las otras dos son instalaciones independientes. Cada una tiene la opción **Buscar actualizaciones**.
+[Sumas SHA-256 de la beta](descargas/v1.1.0-beta.1/SHA256SUMS) · [Inventario de paquetes y firma](descargas/v1.1.0-beta.1/manifiesto.json)
 
-[Comprobar SHA-256](descargas/v1.0.0/SHA256SUMS) · [Cambios de versión](CHANGELOG.md) · [Privacidad](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site/privacidad)
+## Estable 1.0.0
 
-Desarrollado por [its.lyon_2xx](https://www.instagram.com/its.lyon_2xx/).
+[Usuarios](descargas/v1.0.0/traslasierratrabaja-usuarios.apk?raw=1) · [Empresas](descargas/v1.0.0/traslasierratrabaja-empresas.apk?raw=1) · [Emprendedores](descargas/v1.0.0/traslasierratrabaja-emprendedores.apk?raw=1) · [SHA-256](descargas/v1.0.0/SHA256SUMS)
+
+Para instalar, abrí el APK descargado con el instalador del sistema. Comprobá la suma publicada cuando necesites verificar el archivo. Usuarios conserva el paquete y la firma. Las variantes de organización tienen paquetes independientes. La beta no se ofrece desde el actualizador estable. Consultá la disponibilidad de funciones y las condiciones del piloto en las notas.
+
+[Ayuda](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site/ayuda) · [Privacidad](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site/privacidad)
+
+Desarrollado por [Creative Revveal](https://www.instagram.com/its.lyon_2xx/).

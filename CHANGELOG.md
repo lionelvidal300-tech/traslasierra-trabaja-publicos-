@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.1.0-beta.1 · 2 de diciembre de 2026
+
+- Municipios agrega una variante institucional con oficinas, convocatorias, convenios, agenda y novedades.
+- InfoGuía usa el catálogo y las guías del valle. Incluye búsqueda por consulta, fuentes, controles de contexto e historial optativo.
+- El área Mi carrera incorpora CV versionados, preferencias de formación y una tarjeta de disponibilidad voluntaria.
+- Novedades, reacciones, entrevistas, experiencias verificadas y ranking con datos insuficientes identificados.
+- Android 8 o posterior. Las firmas de las variantes existentes se conservaron. Falta la prueba de instalación y actualización en un equipo físico.
+- La mensajería cifrada y la postulación adolescente requieren un piloto específico. La beta se descarga e instala manualmente.
+
 ## 1.0.0
 
 - Lanzamiento del catálogo regional, con filtros por localidad y ofertas aprobadas.
