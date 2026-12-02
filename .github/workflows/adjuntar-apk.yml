@@ -1,0 +1,30 @@
+name: Adjuntar APK verificadas a una Release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Etiqueta existente en GitHub Releases
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verificar archivos y adjuntar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ inputs.tag }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-beta\.[0-9]+)?$ ]]
+          cd "descargas/$RELEASE_TAG"
+          sha256sum --check SHA256SUMS
+          files=(traslasierratrabaja-usuarios.apk traslasierratrabaja-empresas.apk traslasierratrabaja-emprendedores.apk SHA256SUMS)
+          [[ ! -f traslasierratrabaja-municipios.apk ]] || files+=(traslasierratrabaja-municipios.apk)
+          [[ ! -f manifiesto.json ]] || files+=(manifiesto.json)
+          gh release upload "$RELEASE_TAG" "${files[@]}"
