@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.3.1-beta.2
+
+- Abre el panel al volver de iniciar sesión después de reemplazar una sesión vencida en Android.
+
 ## 1.3.1-beta.1
 
 - Inicio propio por perfil y acceso con sesión.

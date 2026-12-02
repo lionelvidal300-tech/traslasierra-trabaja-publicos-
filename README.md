@@ -4,20 +4,20 @@ Bolsa de trabajo para puestos que se realizan en el Valle de Traslasierra, Córd
 
 [Web](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site) · [Descargas web](https://traslasierra-trabaja.espacio-de-t-4170.chatgpt.site/android) · [Releases](https://github.com/lionelvidal300-tech/traslasierra-trabaja-publicos-/releases) · [Changelog](CHANGELOG.md)
 
-## 1.3.1-beta.1 · Portales por rol
+## 1.3.1-beta.2 · Portales por rol
 
-Requiere Android 8.0 o posterior. Los instaladores beta tienen código 12 y se distribuyen de forma manual.
+Requiere Android 8.0 o posterior. Los instaladores beta tienen código 13 y se distribuyen de forma manual.
 
 | Variante | Para quién | APK |
 | --- | --- | --- |
-| Usuarios | Buscar, guardar y postularte, consultar a Sol y acceder a Mi CV | [Usuarios](descargas/v1.3.1-beta.1/traslasierratrabaja-usuarios.apk?raw=1) |
-| Empresas | Verificar una organización, publicar, gestionar candidatos y preparar novedades | [Empresas](descargas/v1.3.1-beta.1/traslasierratrabaja-empresas.apk?raw=1) |
-| Emprendedores | Presentar proyectos, vincular avisos y cambiar al perfil laboral personal | [Emprendedores](descargas/v1.3.1-beta.1/traslasierratrabaja-emprendedores.apk?raw=1) |
-| Municipios | Acreditar una oficina, gestionar convocatorias, delegar permisos y publicar novedades | [Municipios](descargas/v1.3.1-beta.1/traslasierratrabaja-municipios.apk?raw=1) |
+| Usuarios | Buscar, guardar y postularte, consultar a Sol y acceder a Mi CV | [Usuarios](descargas/v1.3.1-beta.2/traslasierratrabaja-usuarios.apk?raw=1) |
+| Empresas | Verificar una organización, publicar, gestionar candidatos y preparar novedades | [Empresas](descargas/v1.3.1-beta.2/traslasierratrabaja-empresas.apk?raw=1) |
+| Emprendedores | Presentar proyectos, vincular avisos y cambiar al perfil laboral personal | [Emprendedores](descargas/v1.3.1-beta.2/traslasierratrabaja-emprendedores.apk?raw=1) |
+| Municipios | Acreditar una oficina, gestionar convocatorias, delegar permisos y publicar novedades | [Municipios](descargas/v1.3.1-beta.2/traslasierratrabaja-municipios.apk?raw=1) |
 
-[Sumas SHA-256 de la beta](descargas/v1.3.1-beta.1/SHA256SUMS) · [Inventario de paquetes y firma](descargas/v1.3.1-beta.1/manifiesto.json)
+[Sumas SHA-256 de la beta](descargas/v1.3.1-beta.2/SHA256SUMS) · [Inventario de paquetes y firma](descargas/v1.3.1-beta.2/manifiesto.json)
 
-[Beta anterior](https://github.com/lionelvidal300-tech/traslasierra-trabaja-publicos-/releases/tag/v1.3.0.a.Beta.0.e1)
+[Beta anterior](https://github.com/lionelvidal300-tech/traslasierra-trabaja-publicos-/releases/tag/v1.3.1-beta.1)
 
 ## Estable 1.0.0
 
