@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.3.1-beta.1
+
+- Inicio propio por perfil y acceso con sesión.
+- Portal de Emprendimientos y portal laboral en una misma cuenta.
+- Sol consulta su manual, presenta las fuentes y abre los enlaces dentro de la aplicación.
+
 ## 1.3.0.a.Beta.0.e1 · Complete edition
 
 - Acceso con correo compartido entre web y Android.
