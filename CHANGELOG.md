@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.3.2
+
+- Disponible la edición oficial con acceso por cuenta y una demo de solo lectura.
+- Sol pasa a pantalla completa con documentación ampliada.
+- Se agregó el reenvío de la confirmación de correo.
+
 ## 1.3.1-beta.2
 
 - Abre el panel al volver de iniciar sesión después de reemplazar una sesión vencida en Android.
