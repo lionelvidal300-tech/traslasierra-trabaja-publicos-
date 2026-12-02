@@ -21,12 +21,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-beta\.[0-9]+)?$ || "$RELEASE_TAG" == "v1.3.0.a.Beta.0.e1" ]]
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-(beta|demo)\.[0-9]+)?$ || "$RELEASE_TAG" == "v1.3.0.a.Beta.0.e1" ]]
           cd "descargas/$RELEASE_TAG"
           sha256sum --check SHA256SUMS
           files=(traslasierratrabaja-usuarios.apk traslasierratrabaja-empresas.apk traslasierratrabaja-emprendedores.apk SHA256SUMS)
           [[ ! -f traslasierratrabaja-municipios.apk ]] || files+=(traslasierratrabaja-municipios.apk)
           [[ ! -f manifiesto.json ]] || files+=(manifiesto.json)
+          if [[ "$RELEASE_TAG" == *-demo.* ]]; then
+            files=(traslasierratrabaja-{usuarios,empresas,emprendedores,municipios,desarrollador}-demo.apk SHA256SUMS manifiesto.json)
+          fi
           upload_flags=()
           [[ "$RELEASE_TAG" != v1.3.0.a.Beta.0.e1 ]] || upload_flags+=(--clobber)
           gh release upload "$RELEASE_TAG" "${files[@]}" "${upload_flags[@]}"

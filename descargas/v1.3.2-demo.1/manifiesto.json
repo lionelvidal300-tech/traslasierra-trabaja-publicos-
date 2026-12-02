@@ -1,0 +1,57 @@
+[
+  {
+    "variant": "desarrollador",
+    "file": "traslasierratrabaja-desarrollador-demo.apk",
+    "applicationId": "ar.traslasierratrabaja.desarrollador.demo",
+    "versionName": "1.3.2-demo.1",
+    "versionCode": 14,
+    "minSdk": 26,
+    "bytes": 824452,
+    "sha256": "89a6a0e477405940fca12ce8c9bec3699c91b97fa9dfdaaf366c445f4bede2e8",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "emprendedores",
+    "file": "traslasierratrabaja-emprendedores-demo.apk",
+    "applicationId": "ar.traslasierratrabaja.emprendedores.demo",
+    "versionName": "1.3.2-demo.1",
+    "versionCode": 14,
+    "minSdk": 26,
+    "bytes": 824452,
+    "sha256": "57303641a6fef9be3ba1072966c2fd34817333d21d7f01a3579059daa94015bf",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "empresas",
+    "file": "traslasierratrabaja-empresas-demo.apk",
+    "applicationId": "ar.traslasierratrabaja.empresas.demo",
+    "versionName": "1.3.2-demo.1",
+    "versionCode": 14,
+    "minSdk": 26,
+    "bytes": 824452,
+    "sha256": "8af79ff2f83b6da51ca952dbf96e268398797a9501f6a149d88293c3f558f89c",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "municipios",
+    "file": "traslasierratrabaja-municipios-demo.apk",
+    "applicationId": "ar.traslasierratrabaja.municipios.demo",
+    "versionName": "1.3.2-demo.1",
+    "versionCode": 14,
+    "minSdk": 26,
+    "bytes": 824452,
+    "sha256": "5c9b5942174ab473fd0599207914b027e1cd4d3ffdc5cbd949842e9e13246548",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "usuarios",
+    "file": "traslasierratrabaja-usuarios-demo.apk",
+    "applicationId": "ar.traslasierratrabaja.app.demo",
+    "versionName": "1.3.2-demo.1",
+    "versionCode": 14,
+    "minSdk": 26,
+    "bytes": 824452,
+    "sha256": "6fa2c7b6678bcac225f89f37f6c4c94a942fbba8a851f0c7ac625cc220763f87",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  }
+]
