@@ -6,7 +6,7 @@ Bolsa de trabajo para puestos que se realizan en el Valle de Traslasierra, Córd
 
 ## 1.3.0.a.Beta.0.e1 · Complete edition
 
-Requiere Android 8.0 o posterior. Los instaladores beta tienen código 10 y se distribuyen de forma manual.
+Requiere Android 8.0 o posterior. Los instaladores beta tienen código 11 y se distribuyen de forma manual.
 
 | Variante | Para quién | APK |
 | --- | --- | --- |

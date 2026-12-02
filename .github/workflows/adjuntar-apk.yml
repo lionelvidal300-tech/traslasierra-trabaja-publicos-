@@ -27,4 +27,6 @@ jobs:
           files=(traslasierratrabaja-usuarios.apk traslasierratrabaja-empresas.apk traslasierratrabaja-emprendedores.apk SHA256SUMS)
           [[ ! -f traslasierratrabaja-municipios.apk ]] || files+=(traslasierratrabaja-municipios.apk)
           [[ ! -f manifiesto.json ]] || files+=(manifiesto.json)
-          gh release upload "$RELEASE_TAG" "${files[@]}"
+          upload_flags=()
+          [[ "$RELEASE_TAG" != v1.3.0.a.Beta.0.e1 ]] || upload_flags+=(--clobber)
+          gh release upload "$RELEASE_TAG" "${files[@]}" "${upload_flags[@]}"
