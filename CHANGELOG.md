@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.3.0.a.Beta.0.e1 · Complete edition
+
+- Acceso con correo compartido entre web y Android.
+- Menú por rol, pantalla de carga centrada y módulos integrados en las APK.
+- Formularios con avisos de error, localidades seleccionables y fechas.
+- Sol, conversaciones privadas y grupos con invitaciones.
+
 ## 1.1.0-beta.2
 
 - Mensajería cifrada integrada en una pantalla protegida dentro de Android. El piloto permanece apagado en producción mientras se validan los dispositivos.
