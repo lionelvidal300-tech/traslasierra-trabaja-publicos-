@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.1.0-beta.2
+
+- Mensajería cifrada integrada en una pantalla protegida dentro de Android. El piloto permanece apagado en producción mientras se validan los dispositivos.
+- Creación del PDF del CV desde la APK y operación identificada para reintentar una postulación.
+- Bandeja de actividad, candidatos de convocatorias propias del municipio y cortes de reputación.
+- Código 9, Android 8 o posterior y misma firma. El canal estable conserva su versión.
+
 ## 1.1.0-beta.1 · 2 de diciembre de 2026
 
 - Municipios agrega una variante institucional con oficinas, convocatorias, convenios, agenda y novedades.

@@ -1,0 +1,46 @@
+[
+  {
+    "variant": "emprendedores",
+    "file": "traslasierratrabaja-emprendedores.apk",
+    "applicationId": "ar.traslasierratrabaja.emprendedores",
+    "versionName": "1.1.0-beta.2",
+    "versionCode": 9,
+    "minSdk": 26,
+    "bytes": 775134,
+    "sha256": "820b68f49f56a7e44086c6f5e12b232de8520aca0f1aa9d7b82d5526efda1a14",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "empresas",
+    "file": "traslasierratrabaja-empresas.apk",
+    "applicationId": "ar.traslasierratrabaja.empresas",
+    "versionName": "1.1.0-beta.2",
+    "versionCode": 9,
+    "minSdk": 26,
+    "bytes": 775134,
+    "sha256": "bfde1b5ee2b69aba83cf3bccbc32fc886f5af0a2837767b1cbb3c3a268c0e01e",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "municipios",
+    "file": "traslasierratrabaja-municipios.apk",
+    "applicationId": "ar.traslasierratrabaja.municipios",
+    "versionName": "1.1.0-beta.2",
+    "versionCode": 9,
+    "minSdk": 26,
+    "bytes": 775134,
+    "sha256": "35cf7ea85d32c912751d474b88033bc7118fde7f057b88b2253c50dd06f3fae4",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  },
+  {
+    "variant": "usuarios",
+    "file": "traslasierratrabaja-usuarios.apk",
+    "applicationId": "ar.traslasierratrabaja.app",
+    "versionName": "1.1.0-beta.2",
+    "versionCode": 9,
+    "minSdk": 26,
+    "bytes": 775134,
+    "sha256": "3f2f856fd66d553fa569b959773bc4e6086c64408b3434e449c9620f99e42b92",
+    "certificateSha256": "5378ba207b7ce5850fe7958fe249829067b9da7099772a883c2ff1b0b44d0488"
+  }
+]
