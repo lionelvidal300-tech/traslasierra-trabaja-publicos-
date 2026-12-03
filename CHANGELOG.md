@@ -1,6 +1,6 @@
 # Cambios
 
-## 1.3.3-beta.1
+## 1.3.3-beta.2
 
 - Catálogo público, panel laboral y espacio de empleadores desde la APK Usuarios.
 - Borradores, aprobación, postulantes por aviso y cierre con datos compartidos entre web y Android.
